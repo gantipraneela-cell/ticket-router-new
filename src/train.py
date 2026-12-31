@@ -28,7 +28,7 @@ MODEL_DIR = ROOT / "models"
 
 TRACKING_URI = os.getenv(
     "MLFLOW_TRACKING_URI",
-    "sqlite:////content/drive/MyDrive/TicketRouter-FDE/mlflow/mlflow.db"
+    "sqlite:////content/drive/MyDrive/ticket-router-new-mlflow/mlflow.db"
 )
 
 mlflow.set_tracking_uri(TRACKING_URI)
